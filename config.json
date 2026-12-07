@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "terraform-docs/gh-actions",
+    "synced_tag": "v1.4.1",
+    "synced_commit": "6de6da0cefcc6b4b7a5cbea4d79d97060733093c",
+    "archived": false
+  }
+}
